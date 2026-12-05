@@ -5,13 +5,16 @@
 #layout: home
 layout: page
 #title: 一橋大学 欅研究室
-title: Keyaki Lab's Web Site
-subtitle: 一橋大学 ソーシャル・データサイエンス学部/研究科 欅研究室
+#title: Keyaki Lab's Web Site
+#title: keyLab
+#subtitle: 一橋大学 ソーシャル・データサイエンス学部・研究科 欅研究室
+#subtitle: 一橋大学 ソーシャル・データサイエンス学部／研究科
+#hero_logo: /assets/images/logo/keylab-logo-light.svg
 #show_sidebar: true
 ---
 <!--<span style="font-size: 200%">-->
-## 欅研究室サイトへようこそ
-[一橋大学 ソーシャル・データサイエンス学部/研究科](https://www.sds.hit-u.ac.jp/){:target="_blank"}
+## 欅研究室へようこそ
+[一橋大学 ソーシャル・データサイエンス学部／大学院ソーシャル・データサイエンス研究科](https://www.sds.hit-u.ac.jp/){:target="_blank"}
 欅研究室では
 
 - __情報アクセス（情報検索，対話システム，情報推薦）課題__

@@ -4,7 +4,8 @@
 
 #layout: home
 layout: page
-title: Keyaki Lab's Web Site
+#title: Keyaki Lab's Web Site
+title: メンバー
 subtitle: 一橋大学 ソーシャル・データサイエンス学部/研究科 欅研究室
 #show_sidebar: true
 ---

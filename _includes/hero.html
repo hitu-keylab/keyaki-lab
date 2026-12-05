@@ -6,8 +6,23 @@
 >
     <div class="hero-body {% if page.hero_darken %} hero-darken {% endif %}">
         <div class="container">
-            <h1 class="title is-2">{{ page.title }}</h1>
-            <p class="subtitle is-3">{{ page.subtitle }}</p>
+            {% if site.hero_logo %}
+                <h1 class="title is-2 is-spaced keylab-hero-title">
+                    <img
+                        class="keylab-hero-logo"
+                        src="{{ site.hero_logo | relative_url }}"
+                        alt="{{ site.title | escape }} — Knowledge Exploration for Society"
+                        width="1468"
+                        height="420"
+                    >
+                </h1>
+				{% if site.hero_subtitle %}
+                	<p class="subtitle is-3">{{ site.hero_subtitle }}</p>
+				{% endif %}
+            {% else %}
+                <h1 class="title is-2">{{ page.title }}</h1>
+                <p class="subtitle is-3">{{ page.subtitle }}</p>
+            {% endif %}
             {% if page.hero_link %}
                 <a href="{{ page.hero_link | relative_url }}" class="button is-info is-large">
                     {{- page.hero_link_text -}}

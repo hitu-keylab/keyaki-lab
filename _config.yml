@@ -18,7 +18,10 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Keyaki Lab
+#title: Keyaki Lab
+title: keyLab
+hero_logo: /assets/images/logo/keylab-logo-light.svg
+#hero_subtitle: 一橋大学 ソーシャル・データサイエンス学部／研究科
 email: a.keyaki@r.hit-u.ac.jp
 description: >- # this means to ignore newlines until "baseurl:"
   This is the website of the Keyaki Laboratory, Graduate School of Social Data Science, Hitotsubashi University.

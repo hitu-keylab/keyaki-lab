@@ -3,8 +3,9 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: page
-title: Keyaki Lab's Web Site
-subtitle: 一橋大学 ソーシャル・データサイエンス学部/研究科 欅研究室
+#title: Keyaki Lab's Web Site
+title: イベント
+#subtitle: 一橋大学 ソーシャル・データサイエンス学部/研究科 欅研究室
 #permalink: /event/
 #show_sidebar: true
 ---

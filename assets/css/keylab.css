@@ -1,0 +1,117 @@
+/* keyLab branding: preserve the existing Bulma hero and navbar colors. */
+.keylab-hero-title {
+    margin-bottom: 0 !important;
+}
+.keylab-hero-logo {
+    display: block;
+    width: 420px;
+    max-width: 100%;
+    height: auto;
+}
+.navbar-item .keylab-nav-symbol {
+    width: 28px;
+    height: 28px;
+    max-height: none;
+    object-fit: contain;
+    flex: 0 0 auto;
+    margin-right: 0.5rem;
+}
+
+.keylab-hero-title + .subtitle {
+    font-size: 1.5rem;
+}
+
+/* Hero section spacing */
+.hero-body:has(.keylab-hero-logo) {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+/* Navbar responsive breakpoint */
+@media screen and (min-width: 680px) and (max-width: 1023px) {
+    .navbar > .container {
+        display: flex;
+        align-items: stretch;
+    }
+
+    .navbar-brand {
+        flex-shrink: 0;
+    }
+
+    .navbar-burger {
+        display: none;
+    }
+
+    .navbar-menu {
+        display: flex;
+        flex-grow: 1;
+        background-color: transparent;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .navbar-start,
+    .navbar-end {
+        display: flex;
+        align-items: stretch;
+    }
+
+    .navbar-item {
+        font-size: 0.9rem;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        white-space: nowrap;
+    }
+
+    .navbar-menu .navbar-item {
+        display: flex;
+        align-items: center;
+        color: #ffffff;
+    }
+
+    .navbar-menu .navbar-item:hover,
+    .navbar-menu .navbar-item.is-active {
+        background-color: rgba(0, 0, 0, 0.08);
+        color: #ffffff;
+    }
+}
+
+/* Mobile affiliation subtitle */
+@media screen and (max-width: 767px) {
+    .keylab-hero-title + .subtitle {
+        font-size: 1.1rem;
+        line-height: 1.5;
+    }
+}
+
+/* Footer */
+.footer.keylab-footer {
+    background-color: #E2ECEF;
+    border-top: 1px solid #C5D8DE;
+    padding: 0.75rem 1.5rem !important;
+}
+
+.keylab-footer-affiliation {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #46535D;
+    text-align: left;
+}
+
+.keylab-footer-affiliation p {
+    margin: 0;
+}
+
+.keylab-footer-affiliation .keylab-footer-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #033361;
+    margin-bottom: 0.25rem;
+}
+
+/* Mobile footer */
+@media screen and (max-width: 767px) {
+    .keylab-footer-affiliation {
+        font-size: 0.8rem;
+    }
+}
