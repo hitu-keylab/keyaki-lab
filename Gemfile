@@ -35,5 +35,6 @@ gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "webrick", "~> 1.8"
+gem "openssl", "~> 3.3", ">= 3.3.1"
 gem "bulma-clean-theme"
 #gem "bulma-clean-theme", path: "themes/bulma-clean-theme"
