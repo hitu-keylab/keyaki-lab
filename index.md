@@ -29,7 +29,7 @@ layout: page
 - B3 の[市岡 奨平](/keyaki-lab/member/ay2026-ichioka/){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [NTCIR-19 R2C2](https://sakailab.com/r2c2/) において，Passage Retrieval subtask において，2 種類の公式評価指標の双方で 1 位を達成しました．（2026.12.9）
 - 東京工科大学の[欅](https://gsdatabase.teu.ac.jp/teuhp/KgApp?resId=S000560){:target="_blank"}先生に「自然言語推論のための数理論理学と形式意味論」というタイトルで講演を行っていただきました．(2026.11.30)
 - 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が[NAIST Granite/NAIST Granite-AI 学際的人材育成ワークショップ2026](https://www.naist.jp/event/2026/11/012011.html){:target="_blank"}にて講演を行いました．(2026.11.20)
-- B4 の[政野 美和](/keyaki-lab/member/ay2025-masano){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [TREC 2026 RAG Track](https://trec-rag.github.io/) において，RAG Task の 4 種類の評価指標で 1 位を達成しました．(2026.11.18)
+- B4 の[政野 美和](/keyaki-lab/member/ay2025-masano){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [TREC 2026 RAG Track](https://trec-rag.github.io/) において，RAG Task の 4 種類の評価指標で 1 位を達成しました．([[報告](https://www.sds.hit-u.ac.jp/4988/){:target="_blank"}]2026.11.18)
 - 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が[2026年度社会連携プログラム第9回医療経済短期集中コース](https://health-economics.hias.hit-u.ac.jp/program/){:target="_blank"}にて講演を行いました．(2026.11.15)
 - B4 の[早田 大紀](/keyaki-lab/member/ay2025-hayata){:target="_blank"} さんの研究の成果が自然言語処理分野の国際ワークショップ [AACL-IJCNLP 2026 SRW](https://2026.aaclnet.org/calls/srw/){:target="_blank"}に採択されました．(2026.10.3)
 - 筑波大・NII などとの共同研究の成果が自然言語処理分野の国際会議 [EMNLP 2026](https://2026.emnlp.org/){:target="_blank"}に採択されました．(2026.8.21)
@@ -41,7 +41,7 @@ layout: page
 - [新メンバー](/keyaki-lab/member)として M1 が 1 名，B3 が 5 名欅研究室に配属されました．(2026.4.1)
 - M1 の[解良 智紀](/keyaki-lab/member/ay2025-kera){:target="_blank"} さんが[一橋大学SPRING事業](https://www.hit-u.ac.jp/shushoku/spring/){:target="_blank"}の選抜学生に予約採用されました．(2026.3.25)
 - 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が[NLP2026](https://anlp.jp/nlp2026/){:target="_blank"}のワークショップ「[未来言語処理ワークショップ](https://sites.google.com/view/mirai-nlp-2026/home){:target="_blank"}」にて招待講演を行いました．(2026.3.13)
-- 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が国際的な情報検索評価ワークショップ [TREC 2025 RAG Track](https://trec-rag.github.io/trec25/){:target="_blank"} において，Retrieval Task で1位，RAG Task で3位を達成しました[[報告](https://www.sds.hit-u.ac.jp/4165/){:target="_blank"}]．(2026.3.10)
+- 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が国際的な情報検索評価ワークショップ [TREC 2025 RAG Track](https://trec-rag.github.io/trec25/){:target="_blank"} において，Retrieval Task で1位，RAG Task で3位を達成しました．[[報告](https://www.sds.hit-u.ac.jp/4165/){:target="_blank"}](2026.3.10)
 - [NLP2026](https://anlp.jp/nlp2026/){:target="_blank"}にて M2 の宍戸 直樹さんが[委員特別賞](https://anlp.jp/nlp2026/award.html){:target="_blank"}を受賞しました．(2026.3.12)
 - M1 の[解良 智紀](/keyaki-lab/member/ay2025-kera){:target="_blank"} さんの研究の成果が説明責任と誠実性のための情報検索に関する国際ワークショップ [IRAI 2026](https://nlpfin.github.io/sites/ECIR2026.html){:target="_blank"}に採択されました．(2026.2.24)
 - B3 の[政野 美和](/keyaki-lab/member/ay2025-masano){:target="_blank"} さんの研究の成果が自然言語処理分野の国際会議 [LREC 2026](https://lrec2026.info/){:target="_blank"}に採択されました．(2026.2.13)
