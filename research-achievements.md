@@ -23,6 +23,8 @@ title: 研究業績
 - Hikari Tanaka, Atsushi Keyaki, and Mamoru Komachi: ``Constructing a Dataset for Hallucination Detection in Japanese Summarization with Fine-grained Faithfulness Labels'', proceedings of the EACL 2026 Student Research Workshop (SRW), March, 2026.
 
 #### 国際会議・国際ワークショップ（査読なし）
+- Shohei Ichioka, Miwa Masano, Daiki Hayata, Saneyuki Okabe, Keisuke Murata, and Atsushi Keyaki: ``Hit-u at the NTCIR-19 R2C2 Task'', Proceedings of the 19th NTCIR Conference (NTCIT-19), December, 2026.
+- Hideo Joho, Atsushi Keyaki, Yuuki Tachioka and Shuhei Yamamoto: ``Overview of the NTCIR-18 Transfer-2 Task'', proceedings of the 18th NTCIR Conference (NTCIT-18), 2025.
 - Miwa Masano, Shohei Ichioka, Tomoki Kera, and Atsushi Keyaki: ``hit-u at TREC 2026 RAG Track'', Proceedings of the 34th Text REtrieval Conference (TREC 2026), November, 2026.
 - Sho Fukada, Atsushi Keyaki, and Yusuke Matsui: ``UTokyo-HitU at TREC 2025 RAG Track: HyDE-Enhanced Sparse-Dense Retrieval Fusion with LLM Reranking'', Proceedings of the 33rd Text REtrieval Conference (TREC 2025), January, 2026.
 
@@ -57,6 +59,8 @@ title: 研究業績
 
 #### 共有タスク参加
 
+- NTCIR-19, R2C2 Task, ranked 1st on both official evaluation metrics in the Passage Ranking subtask (team: hit-u), 2026
+- TREC 2026, RAG Track, ranked 1st on four information-fulfillment metrics in the RAG Task (team: hit-u), 2026
 - TREC 2025, RAG Track, ranked 1st in the Retrieval Task and 3rd in the RAG Task (team: UTokyo), 2026
 
 ### 2025 年
