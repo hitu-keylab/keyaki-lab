@@ -1,10 +1,10 @@
 ---
 layout: post
-title: Keyaki Lab's Web Site
-subtitle: 一橋大学 ソーシャル・データサイエンス研究科 欅研究室
-posttitle: Sansan 株式会社様の研究室訪問
+#title: Keyaki Lab's Web Site
+#subtitle: 一橋大学 ソーシャル・データサイエンス研究科 欅研究室
+title: Sansan 株式会社様の研究室訪問
 author: 欅 惇志
-date:   2025-05-08 00:00:00 +0900
+date: 2025-05-08 00:00:00 +0900
 #categories: jekyll update
 ---
 ## Sansan 株式会社様の研究室訪問

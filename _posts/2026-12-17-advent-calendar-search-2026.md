@@ -1,10 +1,8 @@
 ---
 layout: post
-title: Keyaki Lab's Web Site
-subtitle: 一橋大学 ソーシャル・データサイエンス研究科 欅研究室
-posttitle: 情報検索・検索技術 Advent Calendar 2026
+title: 情報検索・検索技術 Advent Calendar 2026 17 日目
 author: 欅 惇志，政野 美和，市岡 奨平
-date:   2026-12-07 00:00:00 +0900
+date: 2026-12-07 00:00:00 +0900
 #categories: jekyll update
 ---
 # 情報検索・検索技術 Advent Calendar 2026
