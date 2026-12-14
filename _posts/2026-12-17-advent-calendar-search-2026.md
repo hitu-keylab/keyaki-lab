@@ -1,12 +1,12 @@
 ---
 layout: post
-title: 情報検索・検索技術 Advent Calendar 2026 17 日目
+title: 研究室で IR 系共有タスクに参加してみた
 author: 欅 惇志，政野 美和，市岡 奨平
 date: 2026-12-15 00:00:00 +0900
 permalink: /blog/2026/12/17/advent-calendar-search-2026/
 #categories: jekyll update
 ---
-# 情報検索・検索技術 Advent Calendar 2026 17 日目
+# 研究室で IR 系共有タスクに参加してみた
 
 本記事は[情報検索・検索技術 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/search){:target="_blank"} の 17 日目の記事です．
 
