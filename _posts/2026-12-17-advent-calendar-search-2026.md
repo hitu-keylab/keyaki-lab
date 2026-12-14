@@ -5,7 +5,7 @@ author: 欅 惇志，政野 美和，市岡 奨平
 date: 2026-12-07 00:00:00 +0900
 #categories: jekyll update
 ---
-# 情報検索・検索技術 Advent Calendar 2026
+# 情報検索・検索技術 Advent Calendar 2026 17 日目
 
 本記事は[情報検索・検索技術 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/search){:target="_blank"} の 17 日目の記事です．
 
