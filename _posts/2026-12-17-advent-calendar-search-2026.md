@@ -29,7 +29,7 @@ IR 系評価型ワークショップの共有タスクについてあまり馴�
 
 LLM を前提としたタスク設計が本格化する以前の 2023 年から 2026 年現在までの経過の概要を調べるため，各年のタスク名からワードクラウドを作成してみました．
 
-<img src="/keyaki-lab/assets/images/post/advent-calendar-search-2026/wordcloud.png"
+<img src="{{ '/assets/images/post/advent-calendar-search-2026/wordcloud.png' | relative_url }}"
      alt="ワードクラウド"
      style="width: 100%; margin: 0 1em 1em 0;">
 
@@ -207,7 +207,7 @@ TREC 2026 RAG は，関連文書を検索し，その情報を根拠として複
 
 提案手法は「回答計画」「情報の補強」「回答生成」の三段階からなり，各段階の生成や判断はプロンプトで LLM に指示しています．
 
-<img src="/keyaki-lab/assets/images/post/advent-calendar-search-2026/trec2026-rag-pipeline.png"
+<img src="{{ '/assets/images/post/advent-calendar-search-2026/trec2026-rag-pipeline.png' | relative_url }}"
      alt="TREC 2026 RAG 概要図"
      style="width: 100%; margin: 0 1em 1em 0;">
 
