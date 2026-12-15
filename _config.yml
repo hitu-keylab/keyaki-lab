@@ -28,8 +28,10 @@ email: a.keyaki@r.hit-u.ac.jp
 tagline: 欅研究室・一橋大学 SDS
 description: >-
   一橋大学ソーシャル・データサイエンス学部／大学院ソーシャル・データサイエンス研究科の欅研究室です．情報アクセス・自然言語処理・社会科学への応用に関する研究に取り組んでいます．
-baseurl: "/keyaki-lab" # the subpath of your site, e.g. /blog
-url: "https://keyakkie.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+#baseurl: "/keyaki-lab" # the subpath of your site, e.g. /blog
+baseurl: ""
+#url: "https://keyakkie.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.kl.sds.hit-u.ac.jp"
 #permalink: pretty
 permalink: /blog/:year/:month/:day/:title/
 twitter_username: keyakkie
