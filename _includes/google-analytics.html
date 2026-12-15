@@ -1,25 +1,15 @@
 <script>
-    window.dataLayer = window.dataLayer || [];
+    if (localStorage.getItem('analyticsConsent') !== 'denied') {
+        window.dataLayer = window.dataLayer || [];
 
-    function gtag() {
-        dataLayer.push(arguments);
-    }
+        function gtag() {
+            dataLayer.push(arguments);
+        }
 
-    gtag('consent', 'default', {
-        ad_storage: 'denied',
-        ad_user_data: 'denied',
-        ad_personalization: 'denied',
-        analytics_storage: 'denied'
-    });
-
-    let analyticsStarted = false;
-
-    function startAnalytics() {
-        if (analyticsStarted) return;
-        analyticsStarted = true;
-
-        gtag('consent', 'update', {
-            analytics_storage: 'granted'
+        gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
         });
 
         gtag('js', new Date());
@@ -33,9 +23,5 @@
         script.async = true;
         script.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}';
         document.head.appendChild(script);
-    }
-
-    if (localStorage.getItem('analyticsConsent') === 'granted') {
-        startAnalytics();
     }
 </script>
