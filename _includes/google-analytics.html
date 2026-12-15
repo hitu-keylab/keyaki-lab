@@ -1,38 +1,41 @@
 <script>
-    // Define dataLayer and the gtag function.
     window.dataLayer = window.dataLayer || [];
+
     function gtag() {
         dataLayer.push(arguments);
     }
 
-    // Set default consent to 'denied' as a placeholder
-    // Determine actual values based on your own requirements
     gtag('consent', 'default', {
         ad_storage: 'denied',
         ad_user_data: 'denied',
         ad_personalization: 'denied',
-        analytics_storage: 'denied',
+        analytics_storage: 'denied'
     });
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-        dataLayer.push(arguments);
+
+    let analyticsStarted = false;
+
+    function startAnalytics() {
+        if (analyticsStarted) return;
+        analyticsStarted = true;
+
+        gtag('consent', 'update', {
+            analytics_storage: 'granted'
+        });
+
+        gtag('js', new Date());
+
+        gtag('config', '{{ site.google_analytics }}', {
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false
+        });
+
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}';
+        document.head.appendChild(script);
     }
 
-    gtag('js', new Date());
-    gtag('config', '{{ site.google_analytics }}');
-</script>
-
-<script>
-    function consentGrantedAdStorage() {
-        gtag('consent', 'update', {
-            ad_storage: 'granted',
-            ad_user_data: 'granted',
-            ad_personalization: 'granted',
-            analytics_storage: 'granted',
-        });
+    if (localStorage.getItem('analyticsConsent') === 'granted') {
+        startAnalytics();
     }
 </script>

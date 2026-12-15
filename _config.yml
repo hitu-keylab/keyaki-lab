@@ -32,6 +32,7 @@ description: >-
 baseurl: ""
 #url: "https://keyakkie.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 url: "https://www.kl.sds.hit-u.ac.jp"
+google_analytics: "G-QKKG3Z1255"
 #permalink: pretty
 permalink: /blog/:year/:month/:day/:title/
 twitter_username: keyakkie
