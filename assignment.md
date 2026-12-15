@@ -139,7 +139,7 @@ SDS の他の先生と一緒に研究に取り組みたいという学生も歓�
 具体的な流れについては[欅研究室の指導方針](https://comet-gull-c9f.notion.site/1ca47f87e59c80c7bd9ac1b613d3a030?pvs=4){:target="_blank" rel="noopener noreferrer"} にて公開しておりますのでご確認ください．
 
 - __Q. 現在何名の学生が所属している?__<br />
-現在の研究室メンバーは[こちら](/keyaki-lab/member){:target="_blank"}からご確認ください．
+現在の研究室メンバーは[こちら]({{ '/member' | relative_url }}){:target="_blank"}からご確認ください．
 
 <!--
 - __Q. 学生の指導経験はある?__<br />

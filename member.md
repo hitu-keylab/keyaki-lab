@@ -52,10 +52,10 @@ subtitle: 一橋大学 ソーシャル・データサイエンス学部/研究�
 
 ## 元メンバー
 - 近藤 賢志（修士課程，2023.4-2024.8）
-<!-- - [中島 秀太](/keyaki-lab/thesis/#ay2024-nakajima)（修士課程，2023.4-2025.3） -->
-- [中島 秀太](/keyaki-lab/thesis/#ay2024-nakajima){:target="_blank"}（修士課程，2023.4-2025.3）
+<!-- - [中島 秀太]({{ '/thesis/' | relative_url }}#ay2024-nakajima)（修士課程，2023.4-2025.3） -->
+- [中島 秀太]({{ '/thesis/' | relative_url }}#ay2024-nakajima){:target="_blank"}（修士課程，2023.4-2025.3）
 - Wang Che（修士課程，2024.4-2026.3）
-- [岡部 真幸](/keyaki-lab/thesis/#ay2025-okabe){:target="_blank"}（修士課程，2024.4-2026.3）
-- [宍戸 直樹](/keyaki-lab/thesis/#ay2025-shishido){:target="_blank"}（副指導）（修士課程，2024.4-2026.3）
+- [岡部 真幸]({{ '/thesis/' | relative_url }}#ay2025-okabe){:target="_blank"}（修士課程，2024.4-2026.3）
+- [宍戸 直樹]({{ '/thesis/' | relative_url }}#ay2025-shishido){:target="_blank"}（副指導）（修士課程，2024.4-2026.3）
 - 春名 恵吏也（学士課程，2025.4-2026.3）
 - 引野 晴貴（学士課程，2025.4-2026.3）
