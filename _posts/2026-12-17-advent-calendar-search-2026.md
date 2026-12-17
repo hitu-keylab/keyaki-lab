@@ -2,8 +2,8 @@
 layout: post
 title: 研究室で IR 系共有タスクに参加してみた
 author: 欅 惇志，政野 美和，市岡 奨平
-date: 2026-12-15 00:00:00 +0900
-permalink: /blog/2026/12/17/advent-calendar-search-2026/
+date: 2026-12-17 00:00:00 +0900
+#permalink: /blog/2026/12/17/advent-calendar-search-2026/
 #categories: jekyll update
 ---
 # 研究室で IR 系共有タスクに参加してみた
