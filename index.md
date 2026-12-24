@@ -26,7 +26,7 @@ layout: page
 教員（欅）に関しては[個人サイト](https://keyaki.kl.sds.hit-u.ac.jp/%E7%95%A5%E6%AD%B4%E6%B4%BB%E5%8B%95){:target="_blank"}を参照ください．
 
 ## News
-- B3 の[市岡 奨平]({{ '/member/ay2026-ichioka/' | relative_url }}){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [NTCIR-19 R2C2](https://sakailab.com/r2c2/) において，Passage Retrieval subtask において，2 種類の公式評価指標の双方で 1 位を達成しました．（2026.12.9）
+- B3 の[市岡 奨平]({{ '/member/ay2026-ichioka/' | relative_url }}){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [NTCIR-19 R2C2](https://sakailab.com/r2c2/) において，Passage Retrieval subtask において，2 種類の公式評価指標の双方で 1 位を達成しました．[[報告](https://www.sds.hit-u.ac.jp/5058/){:target="_blank"}]（2026.12.9）
 - 東京工科大学の[欅](https://gsdatabase.teu.ac.jp/teuhp/KgApp?resId=S000560){:target="_blank"}先生に「自然言語推論のための数理論理学と形式意味論」というタイトルで講演を行っていただきました．(2026.11.30)
 - 教員の[欅](https://www.keyakkie.com/){:target="_blank"}が[NAIST Granite/NAIST Granite-AI 学際的人材育成ワークショップ2026](https://www.naist.jp/event/2026/11/012011.html){:target="_blank"}にて講演を行いました．(2026.11.20)
 - B4 の[政野 美和]({{ '/member/ay2025-masano' | relative_url }}){:target="_blank"} さんらが国際的な情報検索評価ワークショップ [TREC 2026 RAG Track](https://trec-rag.github.io/) において，RAG Task の 4 種類の評価指標で 1 位を達成しました．[[報告](https://www.sds.hit-u.ac.jp/4988/){:target="_blank"}] (2026.11.18)
